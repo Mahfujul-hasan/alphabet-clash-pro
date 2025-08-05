@@ -1,11 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ALPHABET-CLASH</title>
-</head>
-<body>
-    
-</body>
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- daisy ui and tailwind link  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#010313] min-h-screen poppins">
+    <main
+      class="bg-[url(/images/background.png)] bg-no-repeat min-h-screen bg-center"
+    >
+      <!-- Home section  -->
+      <section
+        class="home-section flex flex-col justify-center items-center min-h-screen"
+      >
+        <div class="text-white text-center space-y-12">
+          <h1 class="anton text-9xl font-normal">ALPHABET CLASH</h1>
+          <p class="text-2xl font-medium">
+            Unleash Your Keyboard Kung Fu : Press “Enter” to Play
+          </p>
+          <button class="btn text-2xl font-semibold px-8 py-6">Play Now</button>
+        </div>
+      </section>
+      <!-- playground section  -->
+      <section
+        class="min-h-screen flex flex-col items-center gap-20 pt-20 hidden"
+      >
+        <!-- playground screen  -->
+        <div
+          class="w-[1024px] h-[320px] border-[20px] rounded-2xl uppercase bg-[#FFFFFFB2] border-[#010313CC]"
+        >
+          <div class="flex justify-center">
+            <p class="text-white bg-[#2F2941] px-7 py-4 rounded-b-xl">
+              Don't watch keyboard while playing...
+            </p>
+          </div>
+          <p class="text-9xl font-bold text-center">y</p>
+        </div>
+        <!-- playground keyboard  -->
+        <div class="">
+          <div class="my-1 flex w-full justify-center gap-1">
+            <kbd class="kbd">q</kbd>
+            <kbd class="kbd">w</kbd>
+            <kbd class="kbd">e</kbd>
+            <kbd class="kbd">r</kbd>
+            <kbd class="kbd">t</kbd>
+            <kbd class="kbd">y</kbd>
+            <kbd class="kbd">u</kbd>
+            <kbd class="kbd">i</kbd>
+            <kbd class="kbd">o</kbd>
+            <kbd class="kbd">p</kbd>
+          </div>
+          <div class="my-1 flex w-full justify-center gap-1">
+            <kbd class="kbd">a</kbd>
+            <kbd class="kbd">s</kbd>
+            <kbd class="kbd">d</kbd>
+            <kbd class="kbd">f</kbd>
+            <kbd class="kbd">g</kbd>
+            <kbd class="kbd">h</kbd>
+            <kbd class="kbd">j</kbd>
+            <kbd class="kbd">k</kbd>
+            <kbd class="kbd">l</kbd>
+          </div>
+          <div class="my-1 flex w-full justify-center gap-1">
+            <kbd class="kbd">z</kbd>
+            <kbd class="kbd">x</kbd>
+            <kbd class="kbd">c</kbd>
+            <kbd class="kbd">v</kbd>
+            <kbd class="kbd">b</kbd>
+            <kbd class="kbd">n</kbd>
+            <kbd class="kbd">m</kbd>
+            <kbd class="kbd">/</kbd>
+          </div>
+        </div>
+        <!-- life score button  -->
+        <div class="w-3/4 flex justify-between">
+          <button
+            class="btn border-none bg-[#894189] text-white px-8 rounded-full"
+          >
+            Life
+            <img src="images/heart.svg" alt="" /> <span>1</span>
+          </button>
+          <button
+            class="btn border-none bg-[#894189] text-white px-8 rounded-full"
+          >
+            Score
+            <img src="images/monitize.svg" alt="" /><span>1</span>
+          </button>
+        </div>
+      </section>
+      <!-- score section  -->
+      <section class="flex flex-col items-center justify-center min-h-screen hidden">
+        <div class="space-y-4 bg  text-center border border-[#FFFFFF33] bg-linear-to-r from-[#FFFFFF8F] to-[#98979700] p-12 rounded-2xl">
+          <h3 class="text-white font-medium text-6xl">
+            <span class="font-extrabold">Score</span> : 14
+          </h3>
+          <button class="btn px-8">Play Again</button>
+          <p class="text-white">Practice will make you Pro</p>
+        </div>
+      </section>
+    </main>
+    <script src="script/alpha.js"></script>
+  </body>
 </html>
